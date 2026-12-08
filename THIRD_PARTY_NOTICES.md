@@ -237,3 +237,5 @@ commands are refused unless an option allows them, except stopping the boost.
    See the License for the specific language governing permissions and
    limitations under the License.
 ```
+
+Danfoss and its logo are trademarks of Danfoss. This integration is unofficial and is not affiliated with, endorsed or sponsored by Danfoss.

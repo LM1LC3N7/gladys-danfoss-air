@@ -143,6 +143,7 @@ up to date at the end of every milestone.
   often; the CCM is shared with the Danfoss app).
 - **Not done**: Bluetooth (none), scenes, widgets, away mode command (not in
   pydanfossair).
+- 2026-12-08 — Logo: forbidden; https://www.danfoss.com/en/terms/ (Intellectual Property): the names, signs and logos of the site are protected trademarks, no licence or right to use any displayed trademark without the written permission of Danfoss; holder 'Danfoss' read there.
 
 ## Next patch
 

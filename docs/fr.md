@@ -99,3 +99,5 @@ ventilation.
 
 Rien ne sort de votre réseau. L’intégration ne garde que l’heure de sa
 dernière lecture dans son volume `/data`.
+
+Danfoss et son logo sont des marques de Danfoss. Cette intégration est non officielle, sans lien avec Danfoss ni approuvée par Danfoss.

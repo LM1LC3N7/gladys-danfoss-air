@@ -95,3 +95,5 @@ off" of a voice assistant never reaches the ventilation.
 
 Nothing leaves your network. The integration keeps only the time of its last
 read in its `/data` volume.
+
+Danfoss and its logo are trademarks of Danfoss. This integration is unofficial and is not affiliated with, endorsed or sponsored by Danfoss.

@@ -97,3 +97,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 Apache-2.0 (`LICENSE`). The ported logic comes from an Apache-2.0 project,
 credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (also shipped in
 the Docker image).
+
+Danfoss and its logo are trademarks of Danfoss. This integration is unofficial and is not affiliated with, endorsed or sponsored by Danfoss.
